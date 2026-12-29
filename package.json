@@ -1,1 +1,1 @@
-{"name":"deseos-2027","private":true,"type":"module","dependencies":{"@netlify/blobs":"^10.0.0"}}
+{"name":"deseos-2027","private":true,"type":"module","dependencies":{"@netlify/blobs":"^10.0.0","@resvg/resvg-js":"^2.6.2"}}
